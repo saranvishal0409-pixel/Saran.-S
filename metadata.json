@@ -1,0 +1,5 @@
+{
+  "name": "தமிழ் கணிதம் (Thamizh Kanitham)",
+  "description": "Tamil Mathematics Learning App for Tamil-medium school students (Classes 1 to 10) following the Samacheer Kalvi syllabus.",
+  "requestFramePermissions": ["microphone"]
+}

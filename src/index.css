@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Tamil", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Tamil Cultural Palette */
+  --color-primary: #F27D26; /* Saffron */
+  --color-secondary: #2E7D32; /* Green */
+  --color-accent: #1976D2; /* Blue */
+  --color-background: #FFF9F5;
+  
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+body {
+  background-color: var(--color-background);
+  color: #1A1A1A;
+  font-family: var(--font-sans);
+}
+
+.kolam-pattern {
+  background-image: radial-gradient(#F27D26 1px, transparent 1px);
+  background-size: 20px 20px;
+  opacity: 0.1;
+}
+
